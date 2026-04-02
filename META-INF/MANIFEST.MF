@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.3.0
+Build-Jdk-Spec: 17
+Specification-Title: EasySMF:JE
+Specification-Version: 2.4
+Specification-Vendor: Black Hill Software Pty Ltd
+Implementation-Title: EasySMF:JE
+Implementation-Version: 2.4.2
+Implementation-Vendor: Black Hill Software Pty Ltd
+Sealed: true
+
